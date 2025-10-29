@@ -1,0 +1,261 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.header{
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.3),rgba(0,0,0,0.3)),url(images/headerbg.png);
+}
+.nav{
+    background-color: white;
+    padding: 20px 50px;
+
+}
+.container{
+    width: 85%;
+    margin: 0 auto;
+
+     
+}
+.logo{
+    float: left;
+    
+}
+.logo a{
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif ;
+    font-weight: bold;
+    letter-spacing: 1px;
+    
+}
+.main-nav{
+    float: right;
+    
+}
+
+.main-nav ul li{
+    display: inline;
+    list-style-type: none;
+    
+}
+.main-nav ul li a{
+    text-decoration: none;
+    color: black;
+    margin-right: 15px;
+    font-size: 15px;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+
+.hero{
+    text-align: center;
+    width: 80%;
+    margin: 100px auto 0 auto;
+}
+.hero h1{
+    color: white;
+    font-size: 60px;
+    font-family: Arial, Helvetica, sans-serif ;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+.hero hr{
+    border: solid 1px dodgerblue;
+    width: 50%;
+    margin: 20px auto;
+}
+.hero p{
+    color: white;
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 25px 25%;
+}
+.hero a{
+    text-decoration: none;
+    padding: 11px 19px;
+    border: solid 1px dodgerblue;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+
+}
+.design{
+    background-color: #eee;
+    text-align: center;
+    padding: 30px 15%;
+}
+.design h2{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 25px;
+}
+.design p{
+    color: gray;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+    font-size: 13px;
+    margin-top: 16px;
+}
+.icons{
+    padding: 50px 0;
+    height: 47vh;
+
+}
+.row{
+    width: 90%;
+    margin: auto;
+}
+.icon{
+    float: left;
+    width: 30%;
+    margin-right: 30px;
+    text-align: center;
+    
+}
+.icon h3{
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 46px;
+}
+.icon p{
+    color: gray;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+    font-size: 14px;
+}
+.gallery{
+    background-color: #eee;
+    padding: 35px 0px;
+    height: 130vh;
+}
+.info{
+    text-align: center;
+}
+.info h4{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    line-height: 2;
+
+}
+.info p{
+    color: gray;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-bottom: 25px;
+    font-size: 14px;
+}
+.x-row{
+    width: 100%;
+    padding: 20px 100px;
+    
+    
+}
+.x-row .item{
+    float: left;
+    width: 31%;
+    margin: 1%;
+    position: relative;
+}
+.x-row .item img{
+    width: 100%;
+}
+.overlay{
+    position: absolute;
+    top: 0; right: 0; bottom: 0; left: 0;
+    background-color: rgba(28, 154, 238, 0.943);
+}
+.contact{
+    background-image: url(images/contactbg.png.jpg);
+    position: relative;
+    padding: 50px 0;
+    background-size: cover;
+    height: 600px;
+}
+.contact-overlay{
+    position: absolute;
+    top: 0; right: 0; left: 0; bottom: 0;
+    background-color: rgba(45, 57, 80, 0.909);
+}
+.contact-info{
+    text-align: center;
+    margin-top: 50px;
+}
+.contact-info h5{
+    font-size: 27px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    line-height: 2;
+    letter-spacing: 1px;
+}
+.contact-info p{
+    color: gray;
+    font-size: 11px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-bottom: 35px;
+}
+.contact-form{
+    text-align: center;
+    margin: 20px auto;
+    width: 600px;
+}
+.contact-form input[type=text],input[type=email],textarea{
+    background: transparent;
+    padding: 15px;
+    margin-bottom: 15px;
+    display: block;
+    width: 600px;
+
+}
+span{
+    background: transparent;
+    float: left;
+    
+    padding: 10px 30px;
+    font-size: 14px;
+    margin-left: 40px;
+    color: white;
+}
+input[type=checkbox]{
+    margin-right: 20px;
+
+}
+input[type=submit]{
+    background: transparent;
+    padding: 10px 30px;
+    color: white;
+    font-size: 16px;
+    border: solid 1px dodgerblue;
+}
+.footer{
+    padding: 25px;
+    background-color: #eee;
+    text-align: right;
+    
+    
+
+}
+.footer p{
+    color: gray;
+    font-size: 14px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: left;
+    float: left;
+    
+    
+}
+.footericon{
+    float: right;
+}
+.footer img{
+    width: 30px;
+    height: 30px;
+    float: left;
+    
+}
+.clear{
+    clear: both;
+}
